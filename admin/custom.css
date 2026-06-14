@@ -1,0 +1,22 @@
+.tcb_post_thumb img{
+	max-width: 100%;
+	max-height: 150px;
+}
+.wpdberror{
+	position:absolute;
+	top:0px;
+	left:-9999px;
+}
+#toplevel_page_scan, #toplevel_page_edit-post_type-acf-field-group, #wp-version-message, #toplevel_page_woocommerce ul li:last-child,#wp-admin-bar-wpseo-menu, #wp-admin-bar-new-content, #menu-media, #toplevel_page_WP-Optimize, #toplevel_page_reslider, #menu-dashboard, #menu-plugins, #menu-tools, #menu-appearance, #toplevel_page_wpcf7, #toplevel_page_wpseo_dashboard, #menu-comments, .update-nag, #wpfooter,#contextual-help-link-wrap,  #menu-users, .wp-menu-separator, #menu-dashboard .wp-submenu, #wp-admin-bar-wp-logo, #toplevel_page_revslider, #wp-admin-bar-comments, #wp-admin-bar-updates, #toplevel_page_ultimate-tinymce{
+    display:none !important;
+}
+#toplevel_page_woocommerce ul li:nth-child(6),
+#toplevel_page_woocommerce ul li:nth-child(1),
+#toplevel_page_woocommerce ul li:nth-child(2),
+#toplevel_page_woocommerce ul li:nth-child(8)
+{
+	display: none;
+}
+#toplevel_page_ar-contactus-key-requests, #toplevel_page_ar-contactus-email-requests, #toplevel_page_wc-admin-path--analytics-overview{
+	display: none;
+}

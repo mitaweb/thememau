@@ -1,0 +1,72 @@
+<script type="text/javascript" src="/wp-content/themes/pte-magic/js/owl.carousel.min.js"></script>
+<script type="text/javascript">
+jQuery(document).ready(function ($) {
+    // Your code here
+    $(".wpgv2 .section-content").owlCarousel({
+        loop:true,
+        dots: true,
+        nav: false,
+        margin:15,
+        stagePadding:5,
+        navText: ['<i class="fa fa-angle-left" aria-hidden="true"></i>', '<i class="fa fa-angle-right" aria-hidden="true"></i>'],
+        autoplay:true,
+        responsive:{
+            100:{
+                items:1,
+            },330:{
+                items:2,
+            },580:{
+                items:5,
+            },
+            768:{
+                items:5,
+            },
+        }
+    });
+    $(".wpgv2 .section-content").addClass('owl-theme').addClass('owl-carousel');
+
+
+    $(".owlbangdiem .col-inner").owlCarousel({
+        loop:true,
+        dots: true,
+        nav: true,
+        margin:15,
+        stagePadding:5,
+        navText: ['<i class="fa fa-angle-left" aria-hidden="true"></i>', '<i class="fa fa-angle-right" aria-hidden="true"></i>'],
+        autoplay:true,
+        responsive:{
+            100:{
+                items:1,
+            }
+        }
+    });
+    $(".owlbangdiem .col-inner").addClass('owl-theme').addClass('owl-carousel');
+
+    $(window).scroll(startCounter);
+
+    var banderaEstandar= true;
+    let winheight = window.screen.height;
+    let heightts = $('.wpthongso').offset().top - winheight + 200;
+    function startCounter() {
+        console.log(heightts, $(this).scrollTop());
+        // if ($(window).scrollTop() > heightts) {
+        if($(this).scrollTop() >= heightts && banderaEstandar){
+            $(window).off("scroll", startCounter);
+            console.log(heightts);
+            $('.wpthongso .so').each(function () {
+                var $this = $(this);
+                var target = $this.attr('target');
+                $({ Counter: 0 }).animate({ Counter: target }, {
+                    duration: 1000,
+                    easing: 'swing',
+                    step: function () {
+                        $this.text(Math.ceil(this.Counter));
+                    }
+                });
+            });
+            banderaEstandar=false;
+        }
+    }
+
+});
+</script>

@@ -1,0 +1,35 @@
+.alp-preview {
+    border: 1px solid #ccc;
+    padding: 12px;
+    border-radius: 8px;
+    display: flex;
+    gap: 12px;
+    max-width: 600px;
+    margin-bottom: 1em;
+}
+
+.alp-preview img {
+    width: 120px;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 0;
+    flex-shrink: 0;
+}
+
+.alp-preview-title {
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0 0 6px 0;
+}
+
+.alp-preview-desc {
+    font-size: 14px;
+    color: #555;
+    margin: 0 0 6px 0;
+    padding: 0;
+}
+
+.alp-preview-link {
+    font-size: 13px;
+    color: #0073aa;
+}
